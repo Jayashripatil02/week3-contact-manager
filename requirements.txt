@@ -1,0 +1,11 @@
+
+# Contact Management System
+# Python standard libraries used:
+# json
+# re
+# csv
+# os
+# shutil
+# datetime
+
+# No external packages required.
